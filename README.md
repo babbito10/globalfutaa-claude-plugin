@@ -20,7 +20,7 @@ we made along the way.
 | `build-livescore-pages` | Scores, live, match centre, tables, team and player pages, phone first                 |
 | `livescore-seo-growth`  | Search engines, sitemaps, structured data, Google News, widget, communities            |
 | `launch-livescore-site` | Private preview, hosting, security, privacy, backups and a go-live checklist           |
-| `build-livescore-apps`  | Installable web app, Android (Google Play) and iPhone (App Store), or one app for both |
+| `build-livescore-apps`  | Home-screen web app, Android (Google Play) and iPhone (App Store), or one app for both |
 | `build-newsroom-studio` | The owner's private studio: editor, football blocks, SEO checks, sharing, figures      |
 
 | Command                     | What it does                                      |
@@ -31,16 +31,10 @@ we made along the way.
 You do not need to name a playbook: ask Claude naturally ("help me choose a football API",
 "get my scores site on Google News") and it uses the right one.
 
-## Install
+## Getting started
 
-In Claude Code:
-
-```
-/plugin marketplace add babbito10/globalfutaa-claude-plugin
-/plugin install globalfutaa@globalfutaa
-```
-
-Then type `/globalfutaa:start`.
+Add GlobalFutaa from the plugin directory in Claude, then type `/globalfutaa:start`. Step-by-step
+help: https://globalfutaa.com/claude-plugin
 
 ## Good to know
 
@@ -48,13 +42,14 @@ Then type `/globalfutaa:start`.
   site's code with you, and you sign up with your own football data provider.
 - Never paste API keys into the chat; Claude tells you where to put them on your server.
 - See every page the playbooks describe working on https://globalfutaa.com.
-- Updates: new versions are published here; run `/plugin marketplace update globalfutaa` (or turn
-  on auto-update) to get them.
+- Updates: new versions are listed under What's new; Claude's plugin settings can update them for
+  you.
 
 ## What's new
 
-- **1.0.3** (22 Dec 2026): playbook wording tidied for the Claude directory (no web addresses, install or command words inside the plugin).
-- **1.0.2** (22 Dec 2026): the plugin folder's README no longer holds install commands or web addresses (directory policy).
+- **1.0.4** (22 Dec 2026): wording tidied for the Claude directory.
+- **1.0.3** (22 Dec 2026): playbook wording tidied for the Claude directory.
+- **1.0.2** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
 - **1.0.0** (22 Dec 2026): first release, eight playbooks and two commands.
 

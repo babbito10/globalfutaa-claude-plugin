@@ -42,6 +42,7 @@ You do not need to name a playbook: ask Claude naturally ("help me choose a foot
 
 ## What's new
 
+- **1.0.4** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.3** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.2** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
