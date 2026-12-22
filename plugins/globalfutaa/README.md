@@ -53,6 +53,7 @@ Then type `/globalfutaa:start`.
 
 ## What's new
 
+- **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
 - **1.0.0** (22 Dec 2026): first release, eight playbooks and two commands.
 
 ## Licence
