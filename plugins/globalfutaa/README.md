@@ -1,7 +1,7 @@
 # GlobalFutaa playbooks for Claude
 
 Build your own football livescore website and apps with Claude, step by step, using the method behind
-**GlobalFutaa**, a live football scores and news site: https://globalfutaa.com
+**GlobalFutaa**, a live football scores and news site (see the plugin's homepage link)
 
 Made by Toolfiti.
 
@@ -31,28 +31,18 @@ we made along the way.
 You do not need to name a playbook: ask Claude naturally ("help me choose a football API",
 "get my scores site on Google News") and it uses the right one.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add babbito10/globalfutaa-claude-plugin
-/plugin install globalfutaa@globalfutaa
-```
-
-Then type `/globalfutaa:start`.
-
 ## Good to know
 
 - The playbooks are the method only: no code, keys or accounts are included. Claude writes your
   site's code with you, and you sign up with your own football data provider.
 - Never paste API keys into the chat; Claude tells you where to put them on your server.
-- See every page the playbooks describe working on https://globalfutaa.com.
-- Updates: new versions are published here; run `/plugin marketplace update globalfutaa` (or turn
-  on auto-update) to get them.
+- Every page the playbooks describe works on the live GlobalFutaa site (the plugin's homepage link).
+- Updates: new versions are listed under What's new; Claude Code's plugin settings can update them
+  for you.
 
 ## What's new
 
+- **1.0.2** (22 Dec 2026): this file no longer holds install commands or web addresses (directory policy).
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
 - **1.0.0** (22 Dec 2026): first release, eight playbooks and two commands.
 
