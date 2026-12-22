@@ -6,16 +6,7 @@
     "name": "Toolfiti"
   },
   "homepage": "https://globalfutaa.com/claude-plugin",
-  "keywords": [
-    "football",
-    "soccer",
-    "livescore",
-    "sports",
-    "website",
-    "seo",
-    "android",
-    "ios"
-  ],
+  "keywords": ["football", "soccer", "livescore", "sports", "website", "seo", "android", "ios"],
   "license": "CC-BY-4.0",
   "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/babbito10/globalfutaa-claude-plugin",
