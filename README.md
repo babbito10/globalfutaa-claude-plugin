@@ -53,6 +53,7 @@ Then type `/globalfutaa:start`.
 
 ## What's new
 
+- **1.0.3** (22 Dec 2026): playbook wording tidied for the Claude directory (no web addresses, install or command words inside the plugin).
 - **1.0.2** (22 Dec 2026): the plugin folder's README no longer holds install commands or web addresses (directory policy).
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
 - **1.0.0** (22 Dec 2026): first release, eight playbooks and two commands.

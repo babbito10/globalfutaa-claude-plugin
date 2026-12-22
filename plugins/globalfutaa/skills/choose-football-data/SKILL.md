@@ -6,7 +6,7 @@ description: Helps choose and compare football (soccer) data providers for a liv
 # Choose the football data
 
 The data provider decides what the site can show. Choose with evidence, not by the homepage.
-(Method from GlobalFutaa, https://globalfutaa.com, which has run on more than one feed.)
+(Method from GlobalFutaa, which has run on more than one feed.)
 
 ## What to check for each provider
 
@@ -29,7 +29,7 @@ say the date you checked.** Compare on:
 
 1. **Building:** a free plan for fixtures, results and tables of the main leagues, plus sample data
    for match details.
-2. **Launch:** a paid plan (often about $10–20 a month for several thousand requests a day) that
+2. **Launch:** a paid plan (often about 10–20 US dollars a month for several thousand requests a day) that
    covers the current season with events, line-ups and statistics.
 3. **Later:** a second feed only for what the first lacks (e.g. highlight videos), never two feeds
    for the same thing without a way to match their clubs and matches.

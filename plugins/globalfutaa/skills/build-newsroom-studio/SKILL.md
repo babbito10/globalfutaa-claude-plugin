@@ -6,7 +6,7 @@ description: Designs the owner's private control room (a "studio") for a footbal
 # Build the studio (the owner's control room)
 
 A livescore site grows through what the owner publishes and measures. GlobalFutaa
-(https://globalfutaa.com) is run from its own built-in studio instead of an outside CMS: one place,
+is run from its own built-in studio instead of an outside CMS: one place,
 one login, and articles that can show live football data. The studio itself is private; the
 articles it publishes are on the site's News pages.
 

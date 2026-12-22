@@ -6,7 +6,7 @@ description: Designs and builds the pages of a football livescore website - scor
 # Build the pages
 
 Fans check scores on phones, on mobile data, in a hurry. Every page must load fast and say the
-score at a glance. Look at https://globalfutaa.com for a working example of each page below.
+score at a glance. Look at the live GlobalFutaa site for a working example of each page below.
 
 ## The pages, in order of value
 
@@ -31,12 +31,12 @@ score at a glance. Look at https://globalfutaa.com for a working example of each
 - **Phone first:** check 320–400 px wide, no sideways scrolling, tap targets at least 24 px.
 - **Fast:** render on the server; load the live connection after the page shows; small logos
   (cache resized copies on your server); a data-saver mode that drops pictures.
-- **Accessible:** real links for tabs and filters (`?tab=`), visible text in accessible names,
+- **Accessible:** real links for tabs and filters (each tab has its own address), visible text in accessible names,
   colour never the only signal, contrast checked in light and dark modes.
 - **Honest data:** hide what is missing rather than showing zeros; "To be decided" only when true.
 - **Languages:** if the readers speak several languages, give each page an address per language
-  (`/fr/...`) and support right-to-left languages with logical CSS (start/end, not left/right).
-- **Install:** a web manifest and service worker make it installable like an app; an app store
+  (a language prefix in the path) and support right-to-left languages with logical CSS (start/end, not left/right).
+- **Home screen:** a web manifest and service worker let fans add it to the home screen like an app; an app store
   version can wrap the website later.
 
 ## Check before moving on

@@ -5,7 +5,7 @@ description: Designs the data side of a football livescore site - a background w
 
 # Fetch, store and pace the data
 
-A livescore site is mostly a careful data pipeline. GlobalFutaa (https://globalfutaa.com) runs
+A livescore site is mostly a careful data pipeline. GlobalFutaa runs
 this way on one small server.
 
 ## Shape

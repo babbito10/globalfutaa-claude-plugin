@@ -5,7 +5,7 @@ description: Takes a football livescore site from private preview to public laun
 
 # Launch safely
 
-GlobalFutaa (https://globalfutaa.com) ran as a private, password-protected preview for weeks
+GlobalFutaa ran as a private, password-protected preview for weeks
 before launch, then went public by flipping one setting. Do the same.
 
 ## While building: a private preview
@@ -28,7 +28,7 @@ before launch, then went public by flipping one setting. Do the same.
 - Headers: `Content-Security-Policy` (`frame-ancestors 'self'`, `object-src 'none'`), `X-Frame-Options`,
   `Permissions-Policy`. Only the widget path may be framed by other sites.
 - Rate-limit sign-in, forms and votes; refuse changes from other origins.
-- Check redirect targets taken from visitors (`?next=`) are your own paths.
+- Check redirect targets taken from visitors (such as a "return to" page after sign-in) are your own pages.
 - Fetch pictures only from the data providers' hosts (no open image proxy).
 - Admin area: one owner account, two-factor sign-in, checked on the server for every request,
   and a plain 404 for everyone else.
@@ -46,7 +46,7 @@ before launch, then went public by flipping one setting. Do the same.
 Run through it with the user and mark each ✅ / ⚠️ / ❌:
 
 1. Home page and a match page load over HTTPS on a phone; `www` redirects to the main address.
-2. Password and `noindex` removed; `robots.txt` allows crawling; sitemap lists real pages.
+2. Password and `noindex` removed; the robots rules allow crawling; sitemap lists real pages.
 3. Live scores update during a match; health check green; uptime monitor alerting.
 4. Backups ran last night; restore test passed.
 5. Security headers present; admin returns 404 when signed out.

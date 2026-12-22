@@ -1,12 +1,21 @@
 {
   "name": "globalfutaa",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Build a football livescore website and apps step by step - web, Android or iPhone, whichever you choose: plan, choose data providers, fetch and pace data, build the pages, get found on Google and launch safely, plus the owner's studio for news and growth. Method from the live site globalfutaa.com.",
   "author": {
     "name": "Toolfiti"
   },
   "homepage": "https://globalfutaa.com/claude-plugin",
-  "keywords": ["football", "soccer", "livescore", "sports", "website", "seo", "android", "ios"],
+  "keywords": [
+    "football",
+    "soccer",
+    "livescore",
+    "sports",
+    "website",
+    "seo",
+    "android",
+    "ios"
+  ],
   "license": "CC-BY-4.0",
   "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/babbito10/globalfutaa-claude-plugin",

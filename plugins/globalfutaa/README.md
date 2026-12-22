@@ -1,7 +1,7 @@
 # GlobalFutaa playbooks for Claude
 
 Build your own football livescore website and apps with Claude, step by step, using the method behind
-**GlobalFutaa**, a live football scores and news site (see the plugin's homepage link)
+**GlobalFutaa**, a live football scores and news site
 
 Made by Toolfiti.
 
@@ -20,7 +20,7 @@ we made along the way.
 | `build-livescore-pages` | Scores, live, match centre, tables, team and player pages, phone first                 |
 | `livescore-seo-growth`  | Search engines, sitemaps, structured data, Google News, widget, communities            |
 | `launch-livescore-site` | Private preview, hosting, security, privacy, backups and a go-live checklist           |
-| `build-livescore-apps`  | Installable web app, Android (Google Play) and iPhone (App Store), or one app for both |
+| `build-livescore-apps`  | Home-screen web app, Android (Google Play) and iPhone (App Store), or one app for both |
 | `build-newsroom-studio` | The owner's private studio: editor, football blocks, SEO checks, sharing, figures      |
 
 | Command                     | What it does                                      |
@@ -36,13 +36,14 @@ You do not need to name a playbook: ask Claude naturally ("help me choose a foot
 - The playbooks are the method only: no code, keys or accounts are included. Claude writes your
   site's code with you, and you sign up with your own football data provider.
 - Never paste API keys into the chat; Claude tells you where to put them on your server.
-- Every page the playbooks describe works on the live GlobalFutaa site (the plugin's homepage link).
+- Every page the playbooks describe works on the live GlobalFutaa site.
 - Updates: new versions are listed under What's new; Claude Code's plugin settings can update them
   for you.
 
 ## What's new
 
-- **1.0.2** (22 Dec 2026): this file no longer holds install commands or web addresses (directory policy).
+- **1.0.3** (22 Dec 2026): wording tidied for the Claude directory.
+- **1.0.2** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
 - **1.0.0** (22 Dec 2026): first release, eight playbooks and two commands.
 

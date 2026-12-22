@@ -6,13 +6,12 @@ description: Gets a football livescore site found and visited - search engine se
 # Get found and grow
 
 Big score apps own the generic searches. A new site wins on specifics: their leagues, their
-language, their teams, and being useful where fans already gather. (Method from GlobalFutaa,
-https://globalfutaa.com.)
+language, their teams, and being useful where fans already gather. (Method from GlobalFutaa.)
 
 ## Search engines
 
 - Every public page: a unique title and description, `canonical` address, and share image.
-- `robots.txt` + `sitemap.xml` generated from the database (matches, teams, competitions, articles).
+- Robots rules and a sitemap generated from the database (matches, teams, competitions, articles).
 - **Do not index thin pages.** Tens of thousands of near-empty player or old-match pages make a
   search engine trust the site less: `noindex` them and leave them out of the sitemap until they
   have real content (e.g. a player with season numbers).
