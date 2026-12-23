@@ -49,7 +49,7 @@ provider, buy a domain, pay for hosting). Everything else you do.
 
 - One step at a time. At the end of each step: what was done, how to check it, what is next.
 - **Secrets never go in the chat or the code.** API keys go in an environment file on the server
-  or the hosting platform's secret settings; tell the user exactly where to paste them.
+  or the hosting platform's secret store; tell the user exactly where to paste them.
 - Keep a short `PLAN.md` in their project with the steps ticked off and the decisions made, so a
   later session can continue.
 - Prefer few services: one server, one database, one cache. Do not add paid services without asking.

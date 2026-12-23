@@ -31,10 +31,9 @@ we made along the way.
 You do not need to name a playbook: ask Claude naturally ("help me choose a football API",
 "get my scores site on Google News") and it uses the right one.
 
-## Getting started
+## More
 
-Add GlobalFutaa from the plugin directory in Claude, then type `/globalfutaa:start`. Step-by-step
-help: https://globalfutaa.com/claude-plugin
+What each playbook covers, with the live pages it describes: https://globalfutaa.com/claude-plugin
 
 ## Good to know
 
@@ -42,11 +41,10 @@ help: https://globalfutaa.com/claude-plugin
   site's code with you, and you sign up with your own football data provider.
 - Never paste API keys into the chat; Claude tells you where to put them on your server.
 - See every page the playbooks describe working on https://globalfutaa.com.
-- Updates: new versions are listed under What's new; Claude's plugin settings can update them for
-  you.
 
 ## What's new
 
+- **1.0.5** (23 Dec 2026): wording tidied for the Claude directory.
 - **1.0.4** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.3** (22 Dec 2026): playbook wording tidied for the Claude directory.
 - **1.0.2** (22 Dec 2026): wording tidied for the Claude directory.

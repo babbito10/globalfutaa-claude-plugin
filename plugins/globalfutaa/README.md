@@ -37,11 +37,10 @@ You do not need to name a playbook: ask Claude naturally ("help me choose a foot
   site's code with you, and you sign up with your own football data provider.
 - Never paste API keys into the chat; Claude tells you where to put them on your server.
 - Every page the playbooks describe works on the live GlobalFutaa site.
-- Updates: new versions are listed under What's new; Claude Code's plugin settings can update them
-  for you.
 
 ## What's new
 
+- **1.0.5** (23 Dec 2026): wording tidied for the Claude directory.
 - **1.0.4** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.3** (22 Dec 2026): wording tidied for the Claude directory.
 - **1.0.2** (22 Dec 2026): wording tidied for the Claude directory.

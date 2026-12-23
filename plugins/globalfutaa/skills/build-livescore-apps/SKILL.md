@@ -22,7 +22,7 @@ Recommend 1 → 2 for Android → 3 when the app has an audience. Never build tw
 ## 1. Home-screen web app (all platforms)
 
 - A web manifest (name, icons, colours, start page) and a small service worker with an offline page.
-- An "Add to home screen" button where the browser offers it; on iPhone, show the "Share → Add to Home Screen" steps.
+- A home-screen button where the browser offers it, and a short note for iPhone users, whose browser has no such button.
 - Web push for match alerts works on Android and on iPhones from iOS 16.4 when the app is on the home screen.
 
 ## 2. Android: the website in Google Play
