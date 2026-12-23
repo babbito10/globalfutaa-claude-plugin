@@ -39,7 +39,7 @@ before launch, then went public by flipping one setting. Do the same.
 - Cookie consent before any analytics or ads cookies (a privacy-friendly, cookie-free counter can
   run without it).
 - Data credit lines if the provider's terms require them.
-- Data download and account deletion if there are accounts.
+- A copy of their data on request and account deletion, if there are accounts.
 
 ## Go-live checklist
 
