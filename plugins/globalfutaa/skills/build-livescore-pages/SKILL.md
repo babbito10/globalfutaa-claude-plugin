@@ -12,7 +12,7 @@ score at a glance. Look at the live GlobalFutaa site for a working example of ea
 
 1. **Scores (home):** the day's matches grouped by competition, the reader's own league first
    (guess from their time zone), a strip of days to swipe, and a calendar. Times in the reader's
-   time zone (store a `tz` cookie from the browser).
+   time zone (remember it in a cookie from the browser).
 2. **Live:** only matches being played, nearest the end first, with the minute. Live updates over
    one connection; a short "Goal" badge when a score changes (respect reduced motion).
 3. **Match centre:** header (crests, score, status, minute), then tabs:
@@ -22,7 +22,7 @@ score at a glance. Look at the live GlobalFutaa site for a working example of ea
 4. **Competition:** table (mark qualification and relegation places only when fixed by the format),
    fixtures, results, top scorers, knockout bracket for cups.
 5. **Team:** next match, form, fixtures, results, squad; calendar subscription (.ics) is loved.
-6. **Player:** profile and season numbers. Thin player pages should be `noindex` (see SEO).
+6. **Player:** profile and season numbers. Thin player pages should be noindex (see SEO).
 7. **Following:** let guests follow teams without an account (stored in the browser), and move
    those follows into an account later if they sign up.
 

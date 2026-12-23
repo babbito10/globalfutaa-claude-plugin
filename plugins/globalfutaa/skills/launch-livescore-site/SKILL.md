@@ -1,6 +1,6 @@
 ---
 name: launch-livescore-site
-description: Takes a football livescore site from private preview to public launch safely - password-protected preview, hosting, HTTPS, backups, monitoring, security headers, privacy and cookie consent, legal pages, then a go-live checklist. Use when someone deploys, hosts, secures or launches a scores site, or runs /globalfutaa:launch-check.
+description: Takes a football livescore site from private preview to public launch safely - password-protected preview, hosting, HTTPS, backups, monitoring, security headers, privacy and cookie consent, legal pages, then a go-live checklist. Use when someone deploys, hosts, secures or launches a scores site, or asks for a launch check.
 ---
 
 # Launch safely
@@ -10,10 +10,10 @@ before launch, then went public by flipping one setting. Do the same.
 
 ## While building: a private preview
 
-- Put the whole site behind a password at the web server, and send `noindex` everywhere, so
+- Put the whole site behind a password at the web server, and send noindex everywhere, so
   search engines never see half-built pages. Exempt only what must stay reachable (the health
   check for the uptime monitor, the app manifest and icons).
-- Going public = one setting that removes the password and the `noindex`, then a redeploy.
+- Going public = one setting that removes the password and the noindex, then a redeploy.
 
 ## Hosting (simple and cheap)
 
@@ -25,8 +25,8 @@ before launch, then went public by flipping one setting. Do the same.
 
 ## Security
 
-- Headers: `Content-Security-Policy` (`frame-ancestors 'self'`, `object-src 'none'`), `X-Frame-Options`,
-  `Permissions-Policy`. Only the widget path may be framed by other sites.
+- Security headers: a content security policy that stops other sites framing your pages and blocks
+  plugins, a frame-options header and a permissions policy. Only the widget may be framed by other sites.
 - Rate-limit sign-in, forms and votes; refuse changes from other origins.
 - Check redirect targets taken from visitors (such as a "return to" page after sign-in) are your own pages.
 - Fetch pictures only from the data providers' hosts (no open image proxy).
@@ -45,8 +45,8 @@ before launch, then went public by flipping one setting. Do the same.
 
 Run through it with the user and mark each ✅ / ⚠️ / ❌:
 
-1. Home page and a match page load over HTTPS on a phone; `www` redirects to the main address.
-2. Password and `noindex` removed; the robots rules allow crawling; sitemap lists real pages.
+1. Home page and a match page load over HTTPS on a phone; the www address redirects to the main one.
+2. Password and noindex removed; the robots rules allow crawling; sitemap lists real pages.
 3. Live scores update during a match; health check green; uptime monitor alerting.
 4. Backups ran last night; restore test passed.
 5. Security headers present; admin returns 404 when signed out.

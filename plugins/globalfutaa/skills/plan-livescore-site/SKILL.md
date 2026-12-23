@@ -1,6 +1,6 @@
 ---
 name: plan-livescore-site
-description: Plans a football livescore website with the user, step by step - asks about leagues, countries, languages and budget, then gives an ordered plan and works through it. Use when someone wants to build, start or plan a football (soccer) scores, fixtures or results site or app, or runs /globalfutaa:start.
+description: Plans a football livescore website with the user, step by step - asks about leagues, countries, languages and budget, then gives an ordered plan and works through it. Use when someone wants to build, start or plan a football (soccer) scores, fixtures or results site or app, or asks to start the guided build.
 ---
 
 # Plan a football livescore site
@@ -33,13 +33,13 @@ Write a numbered plan fitted to the answers, in this order (skip what they do no
 
 | Step | What                                                          | Playbook                      |
 | ---- | ------------------------------------------------------------- | ----------------------------- |
-| 1    | Choose the football data provider(s)                          | `choose-football-data`        |
-| 2    | Server, database and the data fetcher, with request pacing    | `fetch-and-pace-data`         |
-| 3    | Pages: scores by day, live, match, tables, teams              | `build-livescore-pages`       |
-| 4    | Private preview with a password while building                | `launch-livescore-site`       |
-| 5    | Search engines, sharing and the first visitors                | `livescore-seo-growth`        |
-| 6    | Launch checklist, then go public                              | `launch-livescore-site`       |
-| 7    | The owner's studio: news editor, SEO checks, sharing, figures | `build-newsroom-studio`       |
+| 1    | Choose the football data provider(s)                          | choose-football-data        |
+| 2    | Server, database and the data fetcher, with request pacing    | fetch-and-pace-data         |
+| 3    | Pages: scores by day, live, match, tables, teams              | build-livescore-pages       |
+| 4    | Private preview with a password while building                | launch-livescore-site       |
+| 5    | Search engines, sharing and the first visitors                | livescore-seo-growth        |
+| 6    | Launch checklist, then go public                              | launch-livescore-site       |
+| 7    | The owner's studio: news editor, SEO checks, sharing, figures | build-newsroom-studio       |
 | 8    | Later: accounts, alerts, predictions, languages, an app       | (one at a time, after launch) |
 
 Say how long each step usually takes and what **they** must do themselves (sign up with a data
@@ -48,9 +48,9 @@ provider, buy a domain, pay for hosting). Everything else you do.
 ## 3. Work through it
 
 - One step at a time. At the end of each step: what was done, how to check it, what is next.
-- **Secrets never go in the chat or the code.** API keys go in an environment file on the server
-  or the hosting platform's secret store; tell the user exactly where to paste them.
-- Keep a short `PLAN.md` in their project with the steps ticked off and the decisions made, so a
+- **Secrets never go in the chat or the code.** Keys stay private on the server side, in the
+  hosting platform's protected settings area; explain to the user where they belong.
+- Keep a short plan document in their project with the steps ticked off and the decisions made, so a
   later session can continue.
 - Prefer few services: one server, one database, one cache. Do not add paid services without asking.
 - Build with sample data first (invented player names, never real people with made-up facts), so

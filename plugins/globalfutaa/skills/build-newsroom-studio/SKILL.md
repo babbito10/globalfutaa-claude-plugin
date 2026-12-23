@@ -16,7 +16,7 @@ articles it publishes are on the site's News pages.
   web page.
 - **Two-factor sign-in** required; a session older than ~12 hours must sign in again.
 - **Checked on the server for every page and every API call.** Everyone else gets the exact same
-  404 as an unknown address (do not reveal that an admin area exists); `noindex` on all of it.
+  404 as an unknown address (do not reveal that an admin area exists); noindex on all of it.
 - **Activity log:** publishing, deleting, exporting, sending alerts.
 - Add a test that every admin endpoint answers 404 to strangers and to signed-in readers.
 
@@ -45,9 +45,9 @@ articles it publishes are on the site's News pages.
 - Search and share previews; private preview links for someone without an account.
 - Slug changes keep the old address as a redirect.
 - **Translations:** a copy per language linked to the original, shown to that language's readers,
-  with `hreflang` between them.
+  with hreflang between them.
 - **Live match blogs:** timestamped updates merged with the feed's goals and cards, refreshing on the
-  page; `LiveBlogPosting` structured data.
+  page; LiveBlogPosting structured data.
 
 ## 4. Media
 

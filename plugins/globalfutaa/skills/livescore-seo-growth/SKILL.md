@@ -10,15 +10,15 @@ language, their teams, and being useful where fans already gather. (Method from 
 
 ## Search engines
 
-- Every public page: a unique title and description, `canonical` address, and share image.
+- Every public page: a unique title and description, canonical address, and share image.
 - Robots rules and a sitemap generated from the database (matches, teams, competitions, articles).
 - **Do not index thin pages.** Tens of thousands of near-empty player or old-match pages make a
-  search engine trust the site less: `noindex` them and leave them out of the sitemap until they
+  search engine trust the site less: noindex them and leave them out of the sitemap until they
   have real content (e.g. a player with season numbers).
 - When two leagues share a name, add the country to the title ("Premier League (Egypt)").
-- Structured data (JSON-LD): `SportsEvent` on match pages, `BreadcrumbList`, `Organization`,
-  `NewsArticle` on news, `LiveBlogPosting` for live match blogs, `FAQPage` on a FAQ.
-- Languages: one address per language with `hreflang` for each and `x-default`.
+- Structured data (JSON-LD): SportsEvent on match pages, BreadcrumbList, Organization,
+  NewsArticle on news, LiveBlogPosting for live match blogs, FAQPage on a FAQ.
+- Languages: one address per language with hreflang for each and x-default.
 - Set up Google Search Console and Bing Webmaster Tools (a DNS record proves ownership), submit
   the sitemaps, and announce new pages with IndexNow.
 
@@ -37,7 +37,7 @@ fixtures, how it works") refreshed each season.
 - **Social channels** that post goals and articles automatically (Telegram is easy to automate).
 - **Communities:** find where fans of their leagues already talk; take part usefully and follow
   each place's rules on links. Never spam, never fake accounts or reviews.
-- Track every link with campaign parameters (`utm_source`, `utm_medium`, `utm_campaign`) so the
+- Track every link with campaign tags (source, medium and campaign name) so the
   statistics show what worked.
 
 ## Never

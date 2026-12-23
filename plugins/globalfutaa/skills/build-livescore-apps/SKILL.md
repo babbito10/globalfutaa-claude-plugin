@@ -15,7 +15,7 @@ app first, with a Google Play version that is the same website in an app wrapper
 | ------------------------------------------------------- | ------------------------------------------------------- | ---------- | -------------------------------------------------------------------------- |
 | 1. Home-screen web app (PWA)                            | Every phone and computer                                | Low        | Always do this first: free, no store, instant updates                      |
 | 2. Website in an app wrapper                            | Android (Trusted Web Activity); iPhone (a web-view app) | Low–medium | They want a store listing quickly, one code base                           |
-| 3. Native app (one code base, e.g. React Native / Expo) | Android and iPhone together                             | Higher     | They want app-only features, offline lists, in-app ads, a phone-first feel |
+| 3. Native app (one code base, e.g. React Native or Flutter) | Android and iPhone together                             | Higher     | They want app-only features, offline lists, in-app ads, a phone-first feel |
 
 Recommend 1 → 2 for Android → 3 when the app has an audience. Never build two separate native apps.
 
@@ -27,11 +27,11 @@ Recommend 1 → 2 for Android → 3 when the app has an audience. Never build tw
 
 ## 2. Android: the website in Google Play
 
-- Generate a Trusted Web Activity project (e.g. with Bubblewrap) from the web manifest.
+- Generate a Trusted Web Activity project from the web manifest.
 - Prove the site and app belong together: publish a Digital Asset Links statement on the
   site with the app's signing certificate fingerprint.
 - Keep the upload signing key **off the repository** (on the user's server or computer, backed up);
-  build and sign the app bundle (.aab) in CI.
+  build and sign the app bundle in your automated build.
 - Google Play: a developer account (one-off fee). New personal accounts must run a **closed test
   with at least 12 testers for 14 days** before going public: plan it early.
 - Updates to the website appear in the app at once; a new app version is needed only for the wrapper.
@@ -45,11 +45,11 @@ Recommend 1 → 2 for Android → 3 when the app has an audience. Never build tw
 
 ## 3. One native app for both
 
-- React Native with Expo (or Flutter) builds Android and iPhone from one code base and can reuse the
+- React Native or Flutter builds Android and iPhone from one code base and can reuse the
   site's shared types and API client.
 - Read data only from your own API, never from the football provider (keys stay on the server).
 - Live scores over the same live connection as the website; notifications through each platform's
-  push service (Expo's push service or Firebase/APNs directly).
+  push service (the platforms' own push services).
 - Store listings: screenshots per phone size, a privacy policy address, a data-safety / privacy
   nutrition form that matches what the app really collects, age rating.
 - Betting content or odds change store rules and age ratings: leave them out unless decided.

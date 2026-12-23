@@ -14,14 +14,14 @@ we made along the way.
 
 | Playbook                | What it does                                                                           |
 | ----------------------- | -------------------------------------------------------------------------------------- |
-| `plan-livescore-site`   | Asks about your leagues, readers, budget and hosting; gives an ordered plan            |
-| `choose-football-data`  | Compares football data providers: current season, coverage, limits, price              |
-| `fetch-and-pace-data`   | The worker, database and live updates; pacing the daily request allowance              |
-| `build-livescore-pages` | Scores, live, match centre, tables, team and player pages, phone first                 |
-| `livescore-seo-growth`  | Search engines, sitemaps, structured data, Google News, widget, communities            |
-| `launch-livescore-site` | Private preview, hosting, security, privacy, backups and a go-live checklist           |
-| `build-livescore-apps`  | Home-screen web app, Android (Google Play) and iPhone (App Store), or one app for both |
-| `build-newsroom-studio` | The owner's private studio: editor, football blocks, SEO checks, sharing, figures      |
+| plan-livescore-site   | Asks about your leagues, readers, budget and hosting; gives an ordered plan            |
+| choose-football-data  | Compares football data providers: current season, coverage, limits, price              |
+| fetch-and-pace-data   | The worker, database and live updates; pacing the daily request allowance              |
+| build-livescore-pages | Scores, live, match centre, tables, team and player pages, phone first                 |
+| livescore-seo-growth  | Search engines, sitemaps, structured data, Google News, widget, communities            |
+| launch-livescore-site | Private preview, hosting, security, privacy, backups and a go-live checklist           |
+| build-livescore-apps  | Home-screen web app, Android (Google Play) and iPhone (App Store), or one app for both |
+| build-newsroom-studio | The owner's private studio: editor, football blocks, SEO checks, sharing, figures      |
 
 The plugin also includes guided actions for starting a project and checking launch readiness.
 
@@ -37,6 +37,7 @@ You do not need to name a playbook: ask Claude naturally ("help me choose a foot
 
 ## What's new
 
+- **1.0.9** (23 Dec 2026): plainer wording, no code-like text.
 - **1.0.8** (23 Dec 2026): wording simplified for directory review.
 - **1.0.7** (23 Dec 2026): documentation reviewed and wording simplified for directory review.
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
@@ -44,4 +45,4 @@ You do not need to name a playbook: ask Claude naturally ("help me choose a foot
 
 ## Licence
 
-CC BY 4.0: use and adapt freely with credit to Toolfiti (GlobalFutaa). See `LICENSE`.
+CC BY 4.0: use and adapt freely with credit to Toolfiti (GlobalFutaa). See LICENSE.

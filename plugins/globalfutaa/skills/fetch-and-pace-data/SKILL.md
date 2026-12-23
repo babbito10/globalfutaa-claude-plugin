@@ -10,16 +10,15 @@ this way on one small server.
 
 ## Shape
 
-```
-provider API ──> worker (scheduled jobs) ──> database ──> your API ──> pages / app
-                       └── publishes changes ──> pub/sub ──> live connection to browsers
-```
+Data flows one way: the provider's API, then a worker running scheduled jobs, then your database,
+then your own API, then the pages or app. The worker also publishes each change through a
+publish/subscribe channel to a live connection in every open browser.
 
 - **Worker:** the only part that talks to the provider. Fetches, normalises to your own shapes,
   stores, and publishes what changed.
 - **Database:** competitions, seasons, teams, players, matches, events, line-ups, statistics,
-  standings, plus a table mapping each provider's IDs to yours (`provider`, `kind`, `external_id`,
-  `our_id`), so a second provider can join later.
+  standings, plus a table mapping each provider's IDs to yours (the provider, the kind of
+  record, the provider's ID and your ID), so a second provider can join later.
 - **API:** serves pages from the database, with a short cache (seconds) on busy lists.
 - **Live updates:** worker → pub/sub channel → one live connection per browser page, grouped in
   rooms (all live matches, one match, one competition). After a reconnect, refresh the page data to
