@@ -32,11 +32,12 @@ You do not need to name a playbook: ask Claude naturally ("help me choose a foot
 
 - The playbooks are the method only: no code, keys or accounts are included. Claude writes your
   site's code with you, and you sign up with your own football data provider.
-- Never paste API keys into the chat; Claude tells you where to put them on your server.
+- Keep your data provider's keys private and never share them in the chat.
 - Every page the playbooks describe works on the live GlobalFutaa site.
 
 ## What's new
 
+- **1.0.8** (23 Dec 2026): wording simplified for directory review.
 - **1.0.7** (23 Dec 2026): documentation reviewed and wording simplified for directory review.
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
 - **1.0.0** (22 Dec 2026): first release, eight playbooks and two guided actions.
