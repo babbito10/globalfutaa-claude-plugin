@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Playbooks from the team behind GlobalFutaa for building a football livescore website with Claude.",
-    "version": "1.0.9"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "globalfutaa",
       "source": "./plugins/globalfutaa",
       "description": "Build a football livescore website and apps step by step - web, Android or iPhone, whichever you choose: plan, choose data providers, fetch and pace data, build the pages, get found on Google and launch safely, plus the owner's studio for news and growth. Method from the live site GlobalFutaa.",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "author": {
         "name": "Toolfiti"
       },

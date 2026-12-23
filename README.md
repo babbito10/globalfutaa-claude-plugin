@@ -37,6 +37,7 @@ You do not need to name a playbook: ask Claude naturally ("help me choose a foot
 
 ## What's new
 
+- **1.1.0** (23 Dec 2026): the plugin folder no longer carries its own README; this page describes it.
 - **1.0.9** (23 Dec 2026): plainer wording, no code-like text.
 - **1.0.8** (23 Dec 2026): wording simplified for directory review.
 - **1.0.7** (23 Dec 2026): documentation reviewed and wording simplified for directory review.
