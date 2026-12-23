@@ -20,7 +20,7 @@ before launch, then went public by flipping one setting. Do the same.
 - One small virtual server is enough to start (1–2 CPUs, 4 GB memory), upgraded when needed.
 - Containers for the web, API, worker, database and cache, each with a memory limit; swap on.
 - A reverse proxy with automatic HTTPS (e.g. Caddy). Build images in CI, not on the server.
-- Secrets in a server-only environment file or the CI's secret store, never in the repository.
+- Keep secrets in the hosting provider's secure secret manager, separate from the project files.
 - Nightly database dump kept off the server too, and a monthly test that a restore works.
 
 ## Security

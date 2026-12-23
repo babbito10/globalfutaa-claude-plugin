@@ -12,7 +12,7 @@ articles it publishes are on the site's News pages.
 
 ## 1. Lock it down first
 
-- **One owner account.** The admin role is granted only by a command run on the server, never by a
+- **One owner account.** The admin role is granted only through a server-side owner approval process, never by a
   web page.
 - **Two-factor sign-in** required; a session older than ~12 hours must sign in again.
 - **Checked on the server for every page and every API call.** Everyone else gets the exact same

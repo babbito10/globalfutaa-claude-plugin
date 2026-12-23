@@ -7,7 +7,7 @@ Made by Toolfiti.
 
 ## What you get
 
-A Claude plugin with eight playbooks and two commands. **Cross-platform:** build for the web,
+A Claude plugin with eight playbooks and two guided actions. **Cross-platform:** build for the web,
 Android, iPhone or all three, whichever you choose; the server and data are shared. You talk to Claude in plain words; it asks
 a few questions, makes a plan for your site and builds it with you, warning you about the mistakes
 we made along the way.
@@ -23,10 +23,7 @@ we made along the way.
 | `build-livescore-apps`  | Home-screen web app, Android (Google Play) and iPhone (App Store), or one app for both |
 | `build-newsroom-studio` | The owner's private studio: editor, football blocks, SEO checks, sharing, figures      |
 
-| Command                     | What it does                                      |
-| --------------------------- | ------------------------------------------------- |
-| `/globalfutaa:start`        | Starts the guided build                           |
-| `/globalfutaa:launch-check` | Checks your site is ready to go public (✅ ⚠️ ❌) |
+The plugin also includes guided actions for starting a project and checking launch readiness.
 
 You do not need to name a playbook: ask Claude naturally ("help me choose a football API",
 "get my scores site on Google News") and it uses the right one.
@@ -44,13 +41,9 @@ What each playbook covers, with the live pages it describes: [the GlobalFutaa pl
 
 ## What's new
 
-- **1.0.6** (23 Dec 2026): links written as plain Markdown links; wording tidied.
-- **1.0.5** (23 Dec 2026): wording tidied for the Claude directory.
-- **1.0.4** (22 Dec 2026): wording tidied for the Claude directory.
-- **1.0.3** (22 Dec 2026): playbook wording tidied for the Claude directory.
-- **1.0.2** (22 Dec 2026): wording tidied for the Claude directory.
+- **1.0.7** (23 Dec 2026): documentation reviewed and wording simplified for directory review.
 - **1.0.1** (22 Dec 2026): links to the guide, support, privacy policy and terms.
-- **1.0.0** (22 Dec 2026): first release, eight playbooks and two commands.
+- **1.0.0** (22 Dec 2026): first release, eight playbooks and two guided actions.
 
 ## Licence
 
